@@ -4,3 +4,19 @@ venv/*
 .python_packages
 __pycache__
 env.sh
+
+# dotenv environment variables file
+.env*
+.env.test
+.env.*
+
+# Azure Functions local settings (contains local credentials, never commit)
+local.settings.json
+
+
+# Dependency directories
+node_modules/
+
+# knex files
+knex/seeds/*
+!knex/seeds/01_initial_seed.js
